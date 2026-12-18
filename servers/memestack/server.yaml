@@ -1,0 +1,16 @@
+name: memestack
+type: remote
+meta:
+  category: search
+  tags:
+    - search
+    - images
+    - memes
+    - remote
+about:
+  title: MemeStack
+  description: Search memes, infographics, charts and screenshots by meaning, by the text inside them, or by visual similarity, with ready-to-paste citations. Two optional tools (generate_meme, submit_image) are paid per call.
+  icon: https://memestack.ai/favicon-512.png
+remote:
+  transport_type: streamable-http
+  url: https://mcp.memestack.ai/mcp
